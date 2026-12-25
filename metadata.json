@@ -1,0 +1,6 @@
+{
+  "name": "CodeCampus",
+  "description": "Digital study materials library for KLE Society's College of BCA, Gadag. Access notes, previous question papers, assignments, and practical records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
